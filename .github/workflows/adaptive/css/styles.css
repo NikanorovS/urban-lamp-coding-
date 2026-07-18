@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+html, body{
+    width: 100%;
+    height: 100%;
+}
+.header_wrap {
+    position: relative;
+    display: flex;
+    width: 95%;
+    height: 15%;
+    top:2%;
+    left: 50%;
+    transform: translate(-50%);
+    justify-content: space-between;
+    gap: 2%;
+}
+.header_wrap div, .middle_bottom_wrap div, .footer_wrap div {
+    width: 100%;
+    height: 100%;
+    background-color: chocolate;
+}
+.middle_top_wrap {
+    position: relative;
+    width: 95%;
+    height: 30%;
+    top: 4%;
+    left: 50%;
+    transform: translate(-50%);
+    background-color: gold;
+}
+.middle_bottom_wrap {
+    position: relative;
+    display: flex;
+    gap: 2%;
+    width: 95%;
+    height: 20%;
+    left: 50%;
+    transform: translate(-50%);
+    top: 6%;
+}
+.middle_bottom_wrap div {
+    background-color: cornflowerblue;
+}
+.footer_wrap {
+    position: relative;
+    display: flex;
+    gap: 2%;
+    width: 95%;
+    height: 20%;
+    left: 50%;
+    transform: translate(-50%);
+    top: 8%
+}
+.footer_wrap div {
+    background-color: lightgrey;
+}
+.empty {
+    display: inline-block;
+    height: 2%;
+    width: 100%;
+    position: relative;
+    bottom: -8%;
+    visibility: hidden;
+}
+@media (min-width: 700px) and (max-width: 1500px) {
+    .header_wrap {
+        height: 18%;
+        flex-direction: column;
+        gap: 5%;
+    }
+    .middle_top_wrap {
+        height: 22%;
+    }
+    .middle_bottom_wrap {
+        flex-direction: column;
+        height: 25%;
+        gap: 3%;
+    }
+    .footer_wrap {
+        height: 25%;
+        flex-wrap: wrap;
+        gap: 2%;
+    }
+    .footer_wrap div {
+        width: 49%;
+        height: 45%;
+    }
+}
+@media (max-width: 700px) {
+    .header_wrap {
+    height: 19%;
+    flex-direction: column;
+    gap:4%;
+    }
+    .middle_top_wrap {
+        height: 12%;
+    }
+    .middle_bottom_wrap {
+        flex-direction: column;
+        height: 58%;
+        gap: 2%;
+    }
+    .footer_wrap {
+        height: 65%;
+        flex-direction: column;
+        gap: 2%;
+        bottom: 2%;
+    }
+    .empty {
+        visibility: visible;
+    }
+}
